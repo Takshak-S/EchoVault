@@ -1,4 +1,4 @@
-# EchoVault — High-Level Documentation
+# EchoVault
 
 [Source repository](https://github.com/Takshak-S/EchoVault)
 
